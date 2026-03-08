@@ -1,0 +1,125 @@
+@import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro");
+body {
+  background: #2d2d2d;
+  font-family: "Source Sans Pro", sans-serif;
+}
+
+.dungeon-wrapper {
+  box-sizing: border-box;
+  text-align: left;
+  margin-left: 10px;
+  margin-top: 20px;
+}
+
+.dungeon-row {
+  display: flex;
+  justify-content: left;
+  flex-direction: row;
+}
+
+.control-panel {
+  position: absolute;
+  left: 321px;
+  top: 20px;
+  padding: 15px 20px;
+  background: #242424;
+  color: #dddddd;
+  font-size: 1.2rem;
+  box-shadow: inset 2px 2px 7px 1px rgba(0, 0, 0, 0.4);
+}
+
+.control-panel div {
+  line-height: 1.5;
+}
+
+.dungeon-row div {
+  height: 1.1em;
+  width: 1.1em;
+  border-right: 1px solid #dddddd;
+  border-bottom: 1px solid #dddddd;
+  background: #fff;
+}
+
+.modal-window {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: black;
+  color: #dddddd;
+  text-align: center;
+  padding-top: 20px;
+}
+
+.modal-window h1 {
+  color: #8af576;
+  animation: pulse 5s infinite;
+}
+
+.modal-window h2 {
+  color: tomato;
+  animation: pulse 5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 0.3;
+  }
+  55% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0.3;
+  }
+}
+.dungeon-row:last-child div {
+  border-bottom: none;
+}
+
+.dungeon-row div:last-child {
+  border-right: none;
+}
+
+.wall {
+  background: #999999 !important;
+}
+
+.hero {
+  background: #3e3ef7 !important;
+}
+
+.weapon {
+  background: lightblue !important;
+}
+
+.medkit {
+  background: #48b148 !important;
+}
+
+.enemy {
+  background: orange !important;
+}
+
+.boss {
+  background: tomato !important;
+  border: red;
+}
+
+@media (max-width: 500px) {
+  .control-panel {
+    position: relative;
+    margin-top: 5px;
+    text-align: center;
+    left: 0px;
+  }
+
+  .dungeon-row {
+    justify-content: center;
+  }
+
+  .dungeon-wrapper {
+    border-left: none;
+    min-height: 300px;
+  }
+}
